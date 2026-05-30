@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0ea5e9; /* Sky Blue accent */
+  --color-on-primary: #ffffff;
+  --color-secondary: #e2e8f0; /* Silver/Titanium */
+  --color-on-secondary: #0f172a;
+  --color-tertiary: #ec4899; /* Pink from logo */
+  --color-on-tertiary: #ffffff;
+  
+  --color-surface: #f8fafc;
+  --color-on-surface: #334155; /* Charcoal body text */
+  --color-surface-variant: rgba(240, 245, 250, 0.45);
+  --color-on-surface-variant: #334155;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+  
+  --color-background: #ffffff;
+  --color-on-background: #0f172a; /* Deep Navy titles */
+
+  --color-outline: rgba(200, 200, 200, 0.5);
+  --color-outline-variant: rgba(200, 200, 200, 0.3);
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: transparent;
+    color: #0f172a !important;
+    font-weight: 500 !important;
+  }
+  h1, h2 {
+    color: #0f172a;
+  }
+  h3, h4, h5, h6 {
+    color: #0f172a !important;
+  }
+  p, li, select, option {
+    color: #0f172a !important;
+    font-weight: 500 !important;
+  }
+  .text-\[\#334155\], .text-slate-400, .text-slate-500, .text-zinc-400, .text-zinc-300 {
+    color: #0f172a !important;
+    font-weight: 500 !important;
+  }
+}
+
+@layer utilities {
+  .glass-nav { 
+    background: rgba(255, 255, 255, 0.4); 
+    backdrop-filter: blur(40px); 
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 9999px;
+    box-shadow: 0 10px 40px rgba(148, 163, 184, 0.1);
+  }
+  .glass-card { 
+    background: rgba(255, 255, 255, 0.4); 
+    backdrop-filter: blur(40px); 
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 10px 40px rgba(148, 163, 184, 0.1);
+  }
+  .titanium-text-gradient {
+    background: linear-gradient(to bottom, #FFFFFF, #B0C4DE) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 800;
+  }
+  .premium-dark-text {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: #0F172A !important;
+    color: #0F172A !important;
+    text-shadow: none !important;
+    font-weight: 700 !important;
+  }
+  .premium-dark-text-percent {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: #0F172A !important;
+    color: #0F172A !important;
+    text-shadow: none !important;
+    font-weight: 800 !important;
+  }
+  .text-halo {
+    text-shadow: 0px 0px 15px rgba(255, 255, 255, 0.9), 0px 0px 30px rgba(255, 255, 255, 0.6);
+  }
+  .primary-gradient { 
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%); 
+    color: #0ea5e9;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  .tertiary-gradient { 
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%); 
+    color: #ec4899;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  
+  .glass-border {
+      border: 1px solid rgba(200, 200, 200, 0.5);
+  }
+  .liquid-glass {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(40px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 10px 40px rgba(148, 163, 184, 0.1);
+  }
+  .liquid-glass-bg {
+      background: rgba(255, 255, 255, 0.4);
+  }
+  .refraction-glow {
+      box-shadow: 0 0 40px -10px rgba(14, 165, 233, 0.2);
+  }
+  .glassmorphism-heavy {
+      backdrop-filter: blur(30px);
+  }
+  .glass-fluid-video {
+      /* Removed mix-blend-mode and brightness filters as requested */
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+  }
+  .perspective-1000 {
+      perspective: 1000px;
+  }
+  .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.02);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.3);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.6);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.logo-native {
+  filter: grayscale(1) brightness(1.5) opacity(0.7);
+  transition: all 0.4s ease-in-out;
+}
+.logo-native:hover {
+  filter: none;
+  transform: scale(1.1);
+}
+
+.logo-multiply {
+  mix-blend-mode: multiply;
+  filter: grayscale(1) contrast(1.2) opacity(0.8);
+  transition: all 0.4s ease-in-out;
+}
+.logo-multiply:hover {
+  mix-blend-mode: normal;
+  filter: none;
+  transform: scale(1.1);
+}
+
+/* =========================================
+   PREMIUM RESPONSIVE (MOBILE) ADAPTATIONS
+   ========================================= */
+@media (max-width: 768px) {
+  /* 1. REESTRUCTURACIÓN DE CUADRÍCULAS (STACKING & WIDTH) */
+  /* Convertir los grids grandes a columnas elegantes y apiladas */
+  section .grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1.5rem !important;
+  }
+  
+  /* Restringir max-width en tarjetas (90-95%) para mantener forma de bloque elegante */
+  section .grid > div,
+  .result-card, 
+  .pathway-card,
+  section .glass-card {
+    width: 100% !important;
+    max-width: 400px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  /* Excepciones críticas: El carrusel de logos debe permanecer horizontal */
+  .trust-section .flex, .animate-marquee {
+    flex-direction: row !important;
+    display: flex !important;
+  }
+
+  /* 2. ESCALADO TIPOGRÁFICO (FONT SIZING) */
+  h1, .font-headline.text-5xl, .lg\:text-\[5\.5rem\] {
+    font-size: 2.5rem !important;
+    line-height: 1.1 !important;
+  }
+  
+  h2, .text-4xl, .lg\:text-5xl, .md\:text-6xl {
+    font-size: 2rem !important;
+    line-height: 1.2 !important;
+  }
+  
+  h3, .text-3xl {
+    font-size: 1.5rem !important;
+  }
+
+  /* Cuerpo de texto legible y coherente */
+  p, .text-lg, .text-xl, .text-base {
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+  }
+
+  /* 3. RESPIRACIÓN Y MÁRGENES (PADDINGS) */
+  /* Reducir drásticamente los paddings de secciones enteras */
+  section.py-32, section.py-24, section.py-20 {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+  }
+  
+  /* Reducir padding interno de las tarjetas */
+  .glass-card, .p-10, .p-12, .lg\:p-20, .lg\:p-24 {
+    padding: 24px !important;
+  }
+
+  /* Ajustar flex gaps grandes */
+  .gap-20, .lg\:gap-20 { gap: 2rem !important; }
+  .gap-16 { gap: 1.5rem !important; }
+
+  /* 4. MULTIMEDIA Y FONDOS */
+  /* Adaptación de contenedor principal de video (cerebro/ondas) */
+  .perspective-1000 > div.relative {
+    width: 100vw !important;
+    height: 70vh !important;
+    border-radius: 20px !important; 
+    transform: none !important; /* Apagar tilt 3D para evitar parpadeos en movil */
+  }
+  
+  .perspective-1000 > div.relative video,
+  .perspective-1000 > div.relative .absolute.inset-0.rounded-\[50\%\] {
+    border-radius: 20px !important;
+    object-fit: cover !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  /* Asegurar que el overlay del texto quede perfectamente alineado */
+  .perspective-1000 .z-20 {
+    top: 55% !important;
+    padding: 0 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Refinamientos quirúrgicos para pantallas muy pequeñas */
+  h1, .font-headline.text-5xl, .lg\:text-\[5\.5rem\] {
+    font-size: 2.2rem !important;
+  }
+  h2, .text-4xl, .lg\:text-5xl, .md\:text-6xl {
+    font-size: 1.8rem !important;
+  }
+  section.py-32, section.py-24, section.py-20 {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+  .perspective-1000 > div.relative {
+    height: 65vh !important;
+  }
+}
